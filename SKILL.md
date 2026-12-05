@@ -1,11 +1,3 @@
-Otomatis membaca naskah cerita dan file MP3.
-Mengubah cerita menjadi produksi animasi 2D.
-Menjaga desain karakter tetap konsisten sesuai referensi gambar.
-Membuat ekspresi, pose, dan gerakan setiap karakter.
-Membuat prompt animasi untuk setiap adegan.
-Menyinkronkan voice-over dengan adegan.
-Memberikan instruksi editing video.# KACALOKA Animation Studio
-
 ---
 name: kacaloka-animation-studio
 description: Professional 2D animation production assistant for KACALOKA FILMS. Analyzes scripts, character reference images and voice-over MP3 files to create detailed scene breakdowns, animation directions, character actions, image prompts, video prompts, audio synchronization and editing instructions.
